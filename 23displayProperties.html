@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Properties</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+    .box1{
+        border:2px solid blue;
+        margin:45px;
+        padding:60px; 
+        box-sizing:border-box;
+        background-color:cornsilk;
+    }
+    .box2{
+        border:2px solid blue;
+        margin:45px;
+        padding:60px; 
+        box-sizing:border-box;
+        background-color:cornsilk;
+        /* this is for making a block element to a inline element */
+        display:inline; 
+    }
+    .box3{
+        border:2px solid blue;
+        margin:45px;
+        padding:60px; 
+        box-sizing:border-box;
+        background-color:cornsilk;
+         /* this is for making text and text box hidden but space will get empty for another texts */
+        /* display:none; */
+        /* this is for making text and text box hidden and space will be empty for all time */
+        display:flex;
+        visibility:hidden;   
+    }
+    .box4{
+        border:2px solid blue;
+        margin:45px;
+        padding:60px; 
+        box-sizing:border-box;
+        background-color:cornsilk;
+        display:inline-flex;
+    }
+    .box5{
+        border:2px solid blue;
+        margin:45px;
+        padding:60px; 
+        box-sizing:border-box;
+        background-color:cornsilk;
+        display:grid;
+        grid-template-columns: repeat(5,1fr);
+    }
+    
+    
+    </style>
+</head>
+<body>
+    
+    <div class="box1">
+               Pradip Yadav
+    </div>
+    <div class="box2">it's me.</div>
+    <h1 class="box3">Now the ball is in your court.</h1>
+    <div class="box4">box1</div>
+    <div class="box4">box2</div>
+    <div class="box4">box3</div>
+    <div class="box4">box4</div>
+    <div id= box5 class="box5">box1</div>
+    <div class="box5">box2</div>
+    <div class="box5">box3</div>
+    <div  id=box5 class="box5">box4</div>
+    
+    
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>variables</title>
+    <style>
+        :root{
+            --color:rgb(223, 253, 89);
+            --sec_color:lightblue;
+            --third_color:rgb(87, 76, 247);
+            --padding1:10px;
+            --opacity1:0.5;
+        }
+        *{
+            margin: 0;
+            padding: 0;
+        }
+    .nav li{
+        list-style:none;
+        border:2px solid var(--sec_color);
+        margin:10px;
+        padding:var(--padding1);
+        background-color: var(--third_color);
+        border-radius:15px;
+        position:relative;
+        left:50px;
+
+    }
+    li:hover{
+        background-color:var(--color);
+    }
+    ul{
+        display:flex;
+    }
+    .content{
+        border:2px solid var(--sec_color);
+        padding:30px;
+        height:200px;
+        width:200px;
+        overflow:hidden scroll;
+        background-color: var(--sec_color);
+        position:relative;
+        left:50px;
+    }
+    .name{
+        opacity:var(--opacity1);
+        position:relative;
+        left:50px;
+    }
+    .parent{
+        border:2px solid black;
+        position:relative;
+        top:50px;
+        left:50px;
+        border-radius: 20px;
+        height:400px;
+        width:350px;
+        background-color:rgb(211, 211, 205)
+        
+    }
+
+
+    </style>
+</head>
+
+<body>
+    <div class="parent">
+    <h1 class="name">Pradip Yadav</h1>
+    <ul class="nav">
+        <li>Home</li>
+        <li>About</li>
+        <li>contact</li>
+    </ul>
+    <div class="content">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatum at nobis quia, doloribus dolores nesciunt,
+        quidem aliquid in repellendus quis, nam labore explicabo debitis accusantium distinctio ut consectetur incidunt
+        quisquam sapiente impedit aliquam? Aperiam, fuga quibusdam debitis ducimus nam in nesciunt ipsam officia animi
+        cupiditate voluptatum, ipsa impedit vel sint aliquid quaerat fugiat maiores. Hic animi blanditiis ipsam et iusto
+        tempora architecto voluptatum repellendus fugit deleniti? Debitis quas quasi ipsam mollitia dolor! Natus error
+        sit ducimus vero nesciunt quo, quas quia ipsam architecto minima praesentium hic molestias assumenda. Temporibus
+        recusandae eius porro accusamus deserunt in cupiditate mollitia aspernatur a perferendis!</div>
+       </div>
+</body>
+
+</html>

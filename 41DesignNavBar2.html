@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nav Bar</title>
+    <style>
+        *{
+           margin: 0;
+           padding: 0;
+        }
+        .nav{
+            height:50px;
+            width:90vh;
+            /* background-color:white; */
+            border:2px solid white;
+            /* display:flex; */
+            display:grid;
+            grid-template-columns: 4fr 1fr 1fr 1fr 1fr 1fr;
+            justify-items:center;
+            align-items:center;
+            justify-items:self-start;
+            justify-self:center;
+        }
+        .sub{
+             grid-column:1/2;
+             grid-row:1/2;
+             font-size:small;
+             /* align-self:last baseline; */
+             align-self:flex-end;
+             
+        }
+        .title{
+            grid-column:1/2;
+            grid-row:1/2;
+            font-weight:bold;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="title">UltraEdit</div>
+        <div class="tabs1">Product</div>
+        <div class="tabs2">Pricing</div>
+        <div class="tab3">Resources</div>
+        <div class="tabs3">AboutUs</div>
+        <div class="tabs">[?]</div>
+        <div class="sub">An Idera, Inc.Company</div>
+    </div>
+    
+</body>
+</html>

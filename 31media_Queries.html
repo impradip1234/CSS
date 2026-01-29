@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Queries</title>
+    <style>
+        body{
+            background-color: lightskyblue;
+        }
+        @media only screen and (max-width:800px){
+            body{
+                background-color:green;
+                
+            }
+            /* .box li{
+                flex-direction:column;
+            } */
+        }
+
+        @media only screen and (orientation:portrait)
+        {
+           body{ 
+            background-color: red;
+            }
+            /* .box li{
+                flex-direction:column;
+            } */
+        }
+
+        
+        .box li{
+            border:2px solid black;
+            width:48px;
+            height:48px;
+            background-color:blue;
+            margin:40px;
+            padding:40px;
+            
+        }
+        .box li{
+            display:flex;
+        }
+
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center;">Media Queries</h1>
+    <div class="box">
+        <ul>
+    <li ></li>
+    <li ></li>
+    <li ></li>
+    <li ></li>
+    <li ></li>
+    </ul>
+    </div>
+</body>
+</html>

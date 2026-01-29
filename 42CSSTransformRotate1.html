@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ratate</title>
+    <style>
+        .container{
+            
+            width:200px;
+            height:150px;
+            background-color:lightgreen;
+        }
+        .box{
+            border:2px solid black;
+            width:200px;
+            height:150px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+/* origine setting  */
+            transform-origin:10% 10%;
+
+/* rotation will be based on the origine about which it is rotating  */
+            transform:rotate(45deg);
+            /* transform:rotateX(40deg); */
+            /* transform:rotateY(45deg); */
+            
+
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="box">box 1</div>
+    </div>
+</body>
+</html>

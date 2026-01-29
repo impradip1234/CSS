@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>specificity</title>
+
+    <style>
+        /* this id selector has specificity:100 */
+        #para{
+            color:orange;}
+         /* specificity of this selector:1 */
+        p{
+            color:blueviolet;
+        }
+        /* specificity of this selector:1 */
+        h1{
+            color:pink;
+        }
+        /* specificity of this selector:1+10 */
+        h1.speci1{
+            color:blue;
+        }
+        /* specificity of this selector:0 */
+        *{
+            color:purple;
+        }
+        /* specificity of this selector:10 */
+        .specificity {
+            color: blue;
+        }
+
+        /* specificity of this selector:10 */
+        .speci1 {
+            color: yellow;
+        }
+
+        /* specificity of this selector:10 */
+        .speci2 {
+            color: red;
+        }
+
+        /* specificity of this selector:10 */
+        .speci3 {
+            color: green;
+        }
+    </style>
+
+</head>
+
+<body>
+    <h1 class="specificity speci1 speci2 speci3">Specificity</h1>
+    <p id="para">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Placeat excepturi alias quasi accusantium rem vitae
+        repudiandae, quia dolore perspiciatis blanditiis eligendi fuga repellat expedita nobis, optio officiis illum
+        dolorem sit laboriosam perferendis. Odit nobis odio consectetur rerum repellendus reiciendis minima, non
+        repellat neque fugiat, inventore iusto iste id.
+    </p>
+
+</body>
+
+</html>

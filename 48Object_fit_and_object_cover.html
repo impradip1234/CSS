@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>object-fit and object cover</title>
+    <style>
+        .container {
+            border: 2px solid black;
+            background-color: lightsteelblue;
+            width: 700px;
+            height: 700px;
+        }
+
+         .container img{
+             height:200px;
+            width:200px; 
+         object-fit:cover; 
+         /* object-position:top right;  */
+         /* object-fit:fill;  */
+         object-position:50px 50px; 
+         /* object-position:10px 10px;  */
+        } 
+
+        
+    </style>
+</head>
+
+<body>
+    <div class="container">
+    <div class="texts">Hii </div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrnmAj1AjznZgWIBgTn3mbUV2SQVL6k1UhHw&s" alt="">
+    </div>
+
+</body>
+
+</html>

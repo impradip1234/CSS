@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform:scale()</title>
+    <style>
+        
+        .container{
+            background-color:rgb(227, 215, 184);
+            height:200px;
+            width:200px;
+            transform:translateY(500px) translateX(500px);
+            
+        }
+        .box{
+            height:200px;
+            width: 200px;
+            border:2px solid black;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            /* transform:skewX(45deg);
+            transform:skewY(60deg); */
+            transform:skew(30deg);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">DABBA</div>
+    </div>
+    
+</body>
+</html>

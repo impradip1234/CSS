@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>selectors in css</title>
+    <style>
+        /* 1.element selector */
+        div {
+            background-color: bisque;
+            color: blueviolet;
+        }
+
+        /* 2.class selector */
+        .class {
+            background-color: rgb(126, 168, 126);
+            color: blue;
+        }
+
+        /* 3.id selector */
+        #id {
+            color: blue;
+        }
+
+        /* 4.chile selector (p must be directly is div class) */
+        div>p {
+            background-color: black;
+            color: white;
+        }
+
+        /* 5.decendent selector(p may be direct child or not ) */
+        div p {
+            background-color: black;
+            color: white;
+        }
+
+        /* 6.universal selector */
+        * {
+            background-color: blue;
+            margin: 20px;
+        }
+
+        /* 7. pseudo selector */
+        a:visited {
+            color: yellow;
+        }
+
+        a:link {
+            color: green;
+        }
+        a:active{
+            background:red;
+        }
+        a:hover{
+            background-color:yellow;
+        }
+        /*this will apply on the first child of anchor class*/
+        a:first-chile{
+            color:white;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        ELEMENT SELECTOR
+        <p>chile selector.</p>
+        <article>
+            <p>decendent class</p>
+        </article>
+    </div>
+
+    <span class="class">
+        CLASS SELECTOR
+    </span>
+    <br>
+    <span id="id">
+        id SELECTOR
+    </span>
+    
+    <a href="https://www.google.com">go to Google</a>
+    <a href="https://www.facebook.co,">go to Facebook</a>
+
+</body>
+
+</html>

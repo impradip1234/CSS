@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>moreAboutSelectors.html</title>
+    <style>
+        .boxes *{
+            background-color: lightblue;
+            border: 2px solid black;
+            padding: 4px;
+            margin: 5px;
+        }
+        /* .box:first-child {
+            background-color: blue;
+        } */
+
+        /* .box:nth-child(1)::first-line {
+            color: rgb(117, 72, 72);
+        } */
+
+         /* .box:nth-child(1)::first-letter {
+            color: rgb(117, 72, 72);
+            font-size: 100px;
+        } */
+
+         /* .box:nth-child(odd)::first-letter{
+            color:blue;
+         } */
+
+          /* .box:nth-child(even)::first-letter{
+            color:blue;
+         } */
+
+          /* .box:nth-child(3)::first-letter{
+            color:blue;
+            font-size:50px;
+         } */
+
+        /* [data-color="primary"]{
+            font-size: 50px;
+        } */
+
+        /* .boxes::before{
+            content:"hii it's me Pradip Yadav"
+        } */
+
+        /* .boxes::selection{
+            background-color:rgb(24, 32, 32);
+            color:aqua;
+        } */
+
+        input::placeholder{
+            color:rgb(53, 24, 183);
+            font-size:15px;   
+        }
+    </style>
+</head>
+
+<body>
+    <div class="boxes">
+        <div class="box">box1 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perferendis adipisci in quaerat
+            enim ea cumque! Minima, ipsam rem dolor accusantium sapiente officiis similique eligendi, tempora a optio
+            doloribus fuga voluptas suscipit aut voluptatem officia ratione nostrum libero possimus, dolores quae
+            distinctio inventore culpa! Neque, cum.</div>
+        <div class="box">box2</div>
+        <div data-color="primary" =""="box">box3</div>
+        <input type="text" placeholder="type your name here">
+    </div>
+
+
+</body>
+
+</html>

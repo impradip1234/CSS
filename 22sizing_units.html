@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sizing units like px, rem, em, vh, v3, %</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            box-sizing: border-box;
+            border: 2px solid black;
+            /* width: 1528px; */
+            /* width: 100vw; */
+            width: 80vw;
+            height: 10vh;
+            margin: auto;
+            background-color: aquamarine;
+            /* font-size: 21px; */
+        }
+        html{
+            font-size:5;
+        }
+
+        .container {
+            box-sizing: border-box;
+            border: 2px solid black;
+            /* width: 1528px; */
+            /* width: 100vw; */
+            width: 80vw;
+            height: 80vh;
+            margin: 23px auto;
+            background-color: aquamarine;
+        }
+
+        .container >p {
+            /* font-size: 2em; */
+            font-size:2rem;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 class="box">
+        Sizing units like px, rem, em, vh, v3, %
+    </h1>
+    <div class="container">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima doloribus vel quos nesciunt veritatis laborum
+            eaque voluptates unde, magni debitis officiis! Illum ex cupiditate necessitatibus commodi tenetur sint
+            mollitia
+            ea, porro quam sunt officiis dicta veniam facilis quisquam assumenda quo error aliquam animi eligendi? In
+            quaerat totam iure.</p>
+       
+    </div>
+
+</body>
+
+</html>
